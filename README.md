@@ -2,7 +2,7 @@
 
 I’m a software engineer based in Shiraz, Iran. I work across the stack, from browser interfaces to APIs and services that handle live data. My Web3 work includes Telegram Mini Apps, and I also work with distributed systems, DevOps, and applied AI.
 
-I studied computer science at Shiraz University. My experience spans accessible web interfaces, real-time data and messaging, performance work, and integrations with third-party services.
+I studied computer science at Shiraz University and earned my master’s degree in artificial intelligence there. My experience spans accessible web interfaces, real-time data and messaging, performance work, and integrations with third-party services.
 
 [Portfolio](https://amirmolotov.github.io/) · [LinkedIn](https://www.linkedin.com/in/amir-sepehri-119499133/)
 
