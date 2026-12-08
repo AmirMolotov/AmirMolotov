@@ -19,7 +19,12 @@ I studied computer science at Shiraz University. My experience spans accessible 
 
 ## Selected work
 
-- [Momentum Mania](https://momentummania.com/) — A Telegram game built around predicting short-term movements in crypto prices.
-- [TiCkTOM Universe](https://ticktom.com/landing) — A Web3 strategy game with a live map, player raids, and an in-game marketplace.
+- [Momentum Mania](https://momentummania.com/) — Predict short-term crypto price movements in a Telegram Mini App.
+- [TiCkTOM Universe](https://ticktom.com/landing) — A Web3 strategy game with a live map, raids, and an in-game marketplace.
+- [Molo Scheduler](https://scheduler.momentummania.com/) — Fit recurring activities around your Google Calendar and review available sessions before saving a plan.
+- [Molo Tracker](https://github.com/AmirMolotov/molo-tracker) — Review time spent in Windows apps with a timeline, charts, and a calendar.
+- [Molotov Tree Mapper](https://github.com/AmirMolotov/molotov-tree-mapper) — Export directory trees and selected files to Markdown and restore projects from a report.
+- [Molo View](https://github.com/AmirMolotov/molo-view) — Arrange video sources in a resizable wall and listen to a pane by hovering over it.
+- [Molovox Labs](https://github.com/AmirMolotov/MolovoxLabs) — Mix live audio, trigger samples with MIDI, and connect effects through a patch bay.
 
 [Browse my GitHub repositories](https://github.com/AmirMolotov?tab=repositories)
