@@ -1,17 +1,17 @@
 # Hi, I’m Amir Sepehri
 
-I’m a software engineer based in Shiraz, Iran, with a computer science background from Shiraz University. My work spans React and Vue web apps, internal tools, and Windows desktop software built with Rust and Go.
+I’m a software engineer based in Shiraz, Iran. I studied computer science at Shiraz University and build web applications and internal tools, from React and Vue interfaces to APIs and data integrations.
 
-One of my projects was a resource allocation app that helped teams see who was assigned to each project. I built the React interface and worked on the ServiceNow and GraphQL backend. I’ve also worked on real-time maps and built tools for audio, video, and tracking app usage.
+For a resource allocation tool, I built a React interface that helped teams see who was assigned to each project and worked on the ServiceNow and GraphQL backend. I’ve also worked on real-time mapping, student services, and survey tools.
 
 [Portfolio](https://amirmolotov.github.io/) · [LinkedIn](https://www.linkedin.com/in/amir-sepehri-119499133/)
 
 ## Technical skills
 
-- **Windows desktop development** — Rust, Go, Rune, Wails, WebView2, system tray integration, and hotkeys
-- **Interface development** — React, Vue, JavaScript, HTML, and CSS for web and desktop interfaces
-- **Audio and video** — microphone mixing, audio effects and routing, MIDI controls, video playback, and lyric synchronization
-- **Local data and tooling** — SQLite version history, file scanning, Markdown import and export, and Windows installers
+- **Frontend development** — React, Vue, JavaScript, HTML, and CSS
+- **Backend development** — Node.js, GraphQL, and ServiceNow
+- **Data and integrations** — PostgreSQL, MongoDB, and RabbitMQ
+- **Additional languages** — Go, Rust, and Java
 
 ## Featured projects
 
