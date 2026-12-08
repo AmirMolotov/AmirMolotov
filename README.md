@@ -1,6 +1,6 @@
 # Hi, I’m Amir Sepehri
 
-I’m Amir Sepehri, a software engineer in Shiraz, Iran. I work across frontend and backend development, from interfaces and APIs to the infrastructure that runs them. My work includes Web3 and Telegram Mini Apps, and my technical focus also includes distributed systems, DevOps, and applied AI.
+I’m a software engineer based in Shiraz, Iran. I work across the stack, from browser interfaces to APIs and services that handle live data. My Web3 work includes Telegram Mini Apps, and I also work with distributed systems, DevOps, and applied AI.
 
 I studied computer science at Shiraz University. My experience spans accessible web interfaces, real-time data and messaging, performance work, and integrations with third-party services.
 
