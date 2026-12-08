@@ -1,6 +1,6 @@
 # Hi, I’m Amir Sepehri
 
-I’m a software engineer based in Shiraz, Iran. I studied computer science at Shiraz University and build web applications and internal tools, from React and Vue interfaces to APIs and data integrations.
+I’m a software engineer based in Shiraz, Iran. I studied computer science at Shiraz University and have worked across frontend and backend development. My technical interests include distributed systems, infrastructure, and AI.
 
 For a resource allocation tool, I built a React interface that helped teams see who was assigned to each project and worked on the ServiceNow and GraphQL backend. I’ve also worked on real-time mapping, student services, and survey tools.
 
@@ -8,10 +8,11 @@ For a resource allocation tool, I built a React interface that helped teams see 
 
 ## Technical skills
 
-- **Frontend development** — React, Vue, JavaScript, HTML, and CSS
-- **Backend development** — Node.js, GraphQL, and ServiceNow
-- **Data and integrations** — PostgreSQL, MongoDB, and RabbitMQ
-- **Additional languages** — Go, Rust, and Java
+- **Frontend development** — JavaScript, HTML, CSS, React, and Vue
+- **Backend development** — Go, Rust, Java, Node.js, GraphQL, and PostgreSQL
+- **System design** — distributed systems, horizontal scaling, and Kafka
+- **DevOps** — Kubernetes and container orchestration
+- **Generative AI and machine learning** — large language models (LLMs), retrieval-augmented generation (RAG), and ML
 
 ## Featured projects
 
