@@ -19,7 +19,7 @@ I studied computer science at Shiraz University and earned my master’s degree 
 
 ## Selected work
 
-- [Momentum Mania](https://momentummania.com/) — Predict short-term crypto price movements in a Telegram Mini App.
+- [Momentum Mania](https://momentummania.com/?utm_source=github&utm_medium=referral&utm_campaign=profile) — Predict short-term crypto price movements in a Telegram Mini App.
 - [TiCkTOM Universe](https://ticktom.com/landing) — A Web3 strategy game with a live map, raids, and an in-game marketplace.
 - [Molo Scheduler](https://scheduler.momentummania.com/) — Fit recurring activities around your Google Calendar and review available sessions before saving a plan.
 - [Molo Tracker](https://github.com/AmirMolotov/molo-tracker) — Review time spent in Windows apps with a timeline, charts, and a calendar.
